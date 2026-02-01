@@ -51,7 +51,7 @@ class _TabLibraryState extends State<TabLibrary>
   Widget build(BuildContext context) {
     return Column(
       children: [
-        getVerSpace(30.h),
+        getVerSpace(40.h),
         SizedBox(
           // height: 51.h,
           child: Row(
@@ -67,7 +67,7 @@ class _TabLibraryState extends State<TabLibrary>
                   ),
                 ),
               ),
-              getHorSpace(10.h),
+              getHorSpace(20.h),
               getCustomFont(
                 'My Library',
                 20.sp,

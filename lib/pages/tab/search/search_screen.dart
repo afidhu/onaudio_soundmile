@@ -57,12 +57,14 @@ class _HomeState extends State<SearchScreen> {
         body: Column(
           mainAxisAlignment: MainAxisAlignment.start,
           children: [
-            getVerSpace(20.h),
+            getVerSpace(40.h),
+
+
             getAppBar(() {
               backClick();
             }, 'Sound Mile')
                 .paddingSymmetric(horizontal: 10.h),
-            getVerSpace(30.h),
+            getVerSpace(20.h),
             Padding(
               padding: const EdgeInsets.symmetric(horizontal: 10),
               child: CupertinoTextField(

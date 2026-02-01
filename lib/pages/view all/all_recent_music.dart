@@ -32,7 +32,7 @@ class _AllRecentMusicPageState extends State<AllRecentMusicPage> {
         bottomNavigationBar: buildBottomMusicBar(context),
         body: Column(
           children: [
-            getVerSpace(10.h),
+            getVerSpace(8.h),
             getAppBar(() {
               backClick();
             }, 'Recent Music'),

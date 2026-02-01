@@ -51,11 +51,11 @@ class _TabHomeState extends State<TabHome> with SingleTickerProviderStateMixin {
   Widget build(BuildContext context) {
     return Column(
       children: [
-        getVerSpace(50.h),
+        getVerSpace(40.h),
         buildAppBar(),
-        // getVerSpace(30.h),
-        // buildSearchWidget(context),
-        // getVerSpace(30.h),
+        getVerSpace(20.h),
+        buildSearchWidget(context),
+        getVerSpace(30.h),
         Expanded(
           flex: 1,
           child: ListView(
@@ -66,7 +66,7 @@ class _TabHomeState extends State<TabHome> with SingleTickerProviderStateMixin {
               getVerSpace(10.h),
               buildRecentMusicList(),
               getVerSpace(10.h),
-              buildAllMusicList(),
+              _buildAllMusicList(),
               // getVerSpace(5.h),ssss
               // buildArtistList(),
               getVerSpace(5.h),
@@ -77,7 +77,7 @@ class _TabHomeState extends State<TabHome> with SingleTickerProviderStateMixin {
     );
   }
 
-  Column buildAllMusicList() {
+  Widget _buildAllMusicList() {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
@@ -369,18 +369,7 @@ class _TabHomeState extends State<TabHome> with SingleTickerProviderStateMixin {
       crossAxisAlignment: CrossAxisAlignment.center,
       mainAxisAlignment: MainAxisAlignment.spaceBetween,
       children: [
-        Center(
-          child: getTwoRichText(
-            "",
-            accentColor,
-            FontWeight.w700,
-            22.sp,
-            "Sound Mile",
-            textColor,
-            FontWeight.w700,
-            22.sp,
-          ),
-        ),
+        topContainer(),
         IconButton(
           onPressed: () async {
             _refreshController.forward(from: 0); // Start animation
