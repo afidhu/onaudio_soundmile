@@ -32,10 +32,8 @@ class _AllMusicPageState extends State<AllMusicPage> {
         bottomNavigationBar: buildBottomMusicBar(context),
         backgroundColor: bgDark,
         body: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          mainAxisAlignment: MainAxisAlignment.start,
           children: [
-            getVerSpace(10.h),
+            getVerSpace(3.h),
             getAppBar(() {
               backClick();
             }, 'All Music'),
@@ -48,9 +46,9 @@ class _AllMusicPageState extends State<AllMusicPage> {
 
   Column buildAllMusicList() {
     return Column(
-      crossAxisAlignment: CrossAxisAlignment.start,
+      crossAxisAlignment: CrossAxisAlignment.center,
       children: [
-        getVerSpace(10.h),
+        // getVerSpace(0.h),
         Expanded(
           child: Obx(
             () {

@@ -49,6 +49,22 @@ showToast(String s, BuildContext context) {
   }
 }
 
+
+Widget topContainer(){
+  return Center(
+    child: getTwoRichText(
+      "",
+      accentColor,
+      FontWeight.w700,
+      20.sp,
+      "Sound Mile",
+      textColor,
+      FontWeight.w700,
+      22.sp,
+    ),
+  );
+}
+
 Widget getAssetImage(String image,
     {double? width,
     double? height,
@@ -773,30 +789,31 @@ Widget getToolbarWithIcon(Function function) {
 
 Widget getAppBar(Function function, String title, {int? height}) {
   return Container(
-    height: (height ?? 150).h, // Use default height if not provided
+
+    height: (height ?? 110).h, // Use default height if not provided
     // color: secondaryColor,
 
     child: Column(
-      mainAxisAlignment: MainAxisAlignment.spaceBetween,
+      // mainAxisAlignment: MainAxisAlignment.spaceBetween,
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         Align(
-          alignment: Alignment.topLeft,
+          alignment: Alignment(-1, 1),
           child: IconButton(
             onPressed: () {
               function();
             },
             icon: Icon(
               CupertinoIcons.arrow_left,
-              size: 30.h,
+              // size: 30.h,
               color: textColor,
             ),
           ),
         ),
-        getVerSpace(10.h),
+        // getVerSpace(1.h),
         Row(
           children: [
-            getHorSpace(10.h),
+            getHorSpace(5.h),
             Expanded(
               child: getCustomFont(
                 title,
